@@ -2,9 +2,11 @@ import React from 'react'
 import { Outlet } from "react-router-dom";
 import Header from './Header/Header';
 import Footer from './Footer/Footer';
+import './components.css';
 
 
-function layout() {
+
+function Layout() {
   return (
     <>
     <Header/>
@@ -14,4 +16,4 @@ function layout() {
   )
 }
 
-export default layout
+export default Layout
